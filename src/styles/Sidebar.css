@@ -1,0 +1,38 @@
+.logo {
+    height: min(8vh, 4.5vw);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-dark-green);
+}
+
+.top-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6vw;
+}
+
+.bottom-menu {
+    background: var(--color-mint);
+    display: flex;
+    flex-direction: column;
+    gap: min(1.778vh, 1vw);
+    color: black;
+    align-items: center;
+    padding-bottom: min(1.778vh, 1vw);
+}
+
+.bottom-menu-item {
+    width: 100%;
+    height: min(5.867vh, 3.3vw);
+    display: flex;
+    flex-direction: column;
+    gap: 0.3vw;
+    align-items: center;
+    cursor: pointer;
+    margin: 0 min(1.778vh, 1vw);
+}
+.bottom-menu-item:hover {
+    scale: 1.1;
+    transition: scale 0.3s ease-in-out;
+}
